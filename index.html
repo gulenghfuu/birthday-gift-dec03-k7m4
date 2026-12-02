@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#cce0ee">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="舅妈，黄林给您准备了一份可以亲手拆开的生日礼物。">
+  <meta property="og:title" content="舅妈，来拆生日礼物啦！">
+  <meta property="og:description" content="黄林送您一份小惊喜，轻点一下就能拆开。">
+  <meta property="og:type" content="website">
+  <title>舅妈，来拆生日礼物啦！</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="cake.webp">
+  <script src="gift.js" defer></script><script src="party.js" defer></script>
+</head>
+<body>
+  <main class="card" id="card" data-scene="gift">
+    <header><time datetime="2026-12-03">12<span> / </span>03</time>
+      <button type="button" id="sound" aria-label="开启音乐" aria-pressed="false"><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="soundLabel">音乐</span></button>
+    </header>
+    <section id="play" aria-labelledby="heading">
+      <div class="intro" aria-live="polite" aria-atomic="true">
+        <p class="eyebrow" id="salute">亲爱的舅妈</p>
+        <h1 id="heading">来拆礼物啦<span>！</span></h1>
+        <p class="message" id="message">今天的这份小惊喜，留给您亲手打开。</p>
+      </div>
+      <div class="stage" id="stage">
+        <div class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <canvas id="gift" aria-hidden="true"></canvas>
+        <div id="dessert" aria-hidden="true" hidden>
+          <img src="cake.webp" width="680" height="680" alt="">
+          <div class="candle"><i class="wick"></i><i class="flame"></i><i class="smoke"></i></div>
+        </div>
+        <button type="button" class="touch" id="touch" aria-label="拉开彩带"></button>
+      </div>
+      <div class="actions">
+        <button class="action" type="button" id="action">拉开彩带</button>
+        <p class="sender" id="sender">送礼人<span></span>黄林</p>
+      </div>
+    </section>
+    <section id="letter" hidden aria-labelledby="letterTitle">
+      <article class="paper">
+        <div class="cherries" aria-hidden="true"><i></i><b></b></div>
+        <p class="hello">亲爱的舅妈，</p>
+        <h2 id="letterTitle" tabindex="-1">生日快乐！</h2>
+        <p>今天第一块蛋糕给您，最甜的那颗草莓也给您。</p>
+        <p>愿您新的一岁身体健康，想吃什么就去尝，想去哪里就去逛，每天都有一件让自己笑出声的小事。</p>
+        <p>下次见面，再当面祝您生日快乐！</p>
+        <p class="signed">爱您的黄林</p>
+      </article>
+      <button class="again" id="again" type="button">再拆一次</button>
+    </section>
+    <div id="confetti" aria-hidden="true"></div>
+  </main>
+  <audio id="score" src="birthday.mp3" preload="none"></audio>
+</body></html>
